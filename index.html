@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APEX GYM — Forge Your Legacy</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,600;0,700;1,300&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span>APEX</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">APE<span>X</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#trainers" class="nav-link">Trainers</a></li>
+        <li><a href="#membership" class="nav-link">Membership</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="nav-cta" onclick="scrollToSection('membership')">Join Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <h1 class="hero-title reveal">
+        FORGE<br/><span class="outline-text">YOUR</span><br/>LEGACY
+      </h1>
+      <p class="hero-sub reveal">Elite fitness. Expert coaching. Unstoppable results.<br/>Welcome to Apex — where limits don't exist.</p>
+      <div class="hero-actions reveal">
+        <button class="btn-primary" onclick="scrollToSection('membership')">Start Today</button>
+        <button class="btn-ghost" onclick="scrollToSection('services')">Explore Services</button>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-num" data-target="500">0</span><span>+</span><p>Members</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="20">0</span><span>+</span><p>Trainers</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="15">0</span><span>+</span><p>Programs</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="8">0</span><span></span><p>Years Strong</p></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL DOWN</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>STRENGTH TRAINING</span><span class="dot">✦</span>
+      <span>CARDIO BLAST</span><span class="dot">✦</span>
+      <span>PERSONAL TRAINING</span><span class="dot">✦</span>
+      <span>YOGA & RECOVERY</span><span class="dot">✦</span>
+      <span>NUTRITION PLANS</span><span class="dot">✦</span>
+      <span>GROUP CLASSES</span><span class="dot">✦</span>
+      <span>STRENGTH TRAINING</span><span class="dot">✦</span>
+      <span>CARDIO BLAST</span><span class="dot">✦</span>
+      <span>PERSONAL TRAINING</span><span class="dot">✦</span>
+      <span>YOGA & RECOVERY</span><span class="dot">✦</span>
+      <span>NUTRITION PLANS</span><span class="dot">✦</span>
+      <span>GROUP CLASSES</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-card">
+            <div class="about-img-inner">
+              <div class="gym-illustration">
+                <div class="gym-icon">🏋️</div>
+                <div class="gym-rings">
+                  <div class="ring r1"></div>
+                  <div class="ring r2"></div>
+                  <div class="ring r3"></div>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge-card">
+              <span class="badge-year">2016</span>
+              <span class="badge-label">Est. Year</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">More Than A Gym.<br/><span>A Movement.</span></h2>
+          <p>Apex Gym was built for those who refuse to settle. In today's digital world, having a fitness partner that understands you is crucial. We combine elite equipment, world-class trainers, and science-backed programs to help you achieve real, lasting results.</p>
+          <p>Our facility offers a welcoming environment for all fitness levels — from beginners taking their first step to seasoned athletes chasing the next peak. We're not just a gym; we're your fitness home.</p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">⚡</div>
+              <div>
+                <strong>State-of-the-art Equipment</strong>
+                <p>Premium machines and free weights updated regularly</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🔥</div>
+              <div>
+                <strong>Science-backed Programs</strong>
+                <p>Evidence-based training plans for every goal</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🏆</div>
+              <div>
+                <strong>Championship Culture</strong>
+                <p>A community that pushes you toward greatness</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">What We Offer</div>
+        <h2 class="section-title">Our <span>Services</span></h2>
+        <p class="section-sub">Comprehensive fitness programs designed to help you reach every goal</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-num">01</div>
+          <div class="service-icon">🏋️‍♂️</div>
+          <h3>Weight Training</h3>
+          <p>Build muscle, increase strength, and sculpt your physique with our structured weight training programs led by certified coaches.</p>
+          <ul class="service-features">
+            <li>Personalized strength plans</li>
+            <li>Progressive overload tracking</li>
+            <li>Form & technique coaching</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-num">02</div>
+          <div class="service-icon">🏃‍♂️</div>
+          <h3>Cardio Programs</h3>
+          <p>Torch calories, improve endurance, and boost your cardiovascular health with high-energy cardio sessions tailored to your pace.</p>
+          <ul class="service-features">
+            <li>HIIT & steady-state options</li>
+            <li>Heart rate monitoring</li>
+            <li>Treadmill, cycle & row</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+        <div class="service-card reveal featured-card" data-delay="200">
+          <div class="featured-tag">Most Popular</div>
+          <div class="service-num">03</div>
+          <div class="service-icon">👤</div>
+          <h3>Personal Training</h3>
+          <p>One-on-one sessions with elite trainers who craft a custom plan aligned to your body type, goals, and schedule.</p>
+          <ul class="service-features">
+            <li>1-on-1 dedicated sessions</li>
+            <li>Custom nutrition advice</li>
+            <li>Progress tracking & reports</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+        <div class="service-card reveal" data-delay="300">
+          <div class="service-num">04</div>
+          <div class="service-icon">🧘</div>
+          <h3>Yoga & Recovery</h3>
+          <p>Restore, recover, and find balance. Our yoga and recovery sessions improve flexibility, reduce stress, and speed up healing.</p>
+          <ul class="service-features">
+            <li>Morning & evening classes</li>
+            <li>Foam rolling sessions</li>
+            <li>Mindfulness coaching</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+        <div class="service-card reveal" data-delay="400">
+          <div class="service-num">05</div>
+          <div class="service-icon">🥗</div>
+          <h3>Nutrition Planning</h3>
+          <p>Fuel your body the right way. Our certified nutritionists create meal plans aligned with your fitness goals and lifestyle.</p>
+          <ul class="service-features">
+            <li>Macro-based meal plans</li>
+            <li>Supplement guidance</li>
+            <li>Weekly check-ins</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+        <div class="service-card reveal" data-delay="500">
+          <div class="service-num">06</div>
+          <div class="service-icon">👥</div>
+          <h3>Group Classes</h3>
+          <p>Train together, grow together. High-energy group classes that combine motivation, fun, and serious results.</p>
+          <ul class="service-features">
+            <li>Zumba, Crossfit & more</li>
+            <li>Community challenges</li>
+            <li>Flexible class schedules</li>
+          </ul>
+          <a href="#membership" class="service-link">Get Started →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRAINERS ===== -->
+  <section id="trainers" class="trainers section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Expert Team</div>
+        <h2 class="section-title">Meet Our <span>Trainers</span></h2>
+        <p class="section-sub">World-class coaches dedicated to your transformation</p>
+      </div>
+      <div class="trainers-grid">
+        <div class="trainer-card reveal">
+          <div class="trainer-img">
+            <div class="trainer-avatar" style="--clr: #ff4d00">
+              <span>MK</span>
+              <div class="avatar-ring"></div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Marcus Kane</h3>
+            <span class="trainer-role">Head Strength Coach</span>
+            <p>10+ years experience. Former national powerlifting champion. Specializes in hypertrophy and strength building.</p>
+            <div class="trainer-stats">
+              <div><strong>200+</strong><span>Clients</span></div>
+              <div><strong>10yr</strong><span>Experience</span></div>
+              <div><strong>5★</strong><span>Rating</span></div>
+            </div>
+            <div class="trainer-tags">
+              <span>Powerlifting</span>
+              <span>Hypertrophy</span>
+              <span>Nutrition</span>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" data-delay="100">
+          <div class="trainer-img">
+            <div class="trainer-avatar" style="--clr: #00d4ff">
+              <span>SR</span>
+              <div class="avatar-ring"></div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Sofia Reyes</h3>
+            <span class="trainer-role">Cardio & HIIT Specialist</span>
+            <p>Certified HIIT instructor and marathon runner. Expert in cardiovascular conditioning and fat loss programming.</p>
+            <div class="trainer-stats">
+              <div><strong>150+</strong><span>Clients</span></div>
+              <div><strong>7yr</strong><span>Experience</span></div>
+              <div><strong>5★</strong><span>Rating</span></div>
+            </div>
+            <div class="trainer-tags">
+              <span>HIIT</span>
+              <span>Cardio</span>
+              <span>Fat Loss</span>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" data-delay="200">
+          <div class="trainer-img">
+            <div class="trainer-avatar" style="--clr: #a855f7">
+              <span>JL</span>
+              <div class="avatar-ring"></div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>James Lim</h3>
+            <span class="trainer-role">Yoga & Recovery Coach</span>
+            <p>Certified yoga instructor with expertise in injury prevention, mobility work, and mental wellness practices.</p>
+            <div class="trainer-stats">
+              <div><strong>180+</strong><span>Clients</span></div>
+              <div><strong>8yr</strong><span>Experience</span></div>
+              <div><strong>5★</strong><span>Rating</span></div>
+            </div>
+            <div class="trainer-tags">
+              <span>Yoga</span>
+              <span>Mobility</span>
+              <span>Wellness</span>
+            </div>
+          </div>
+        </div>
+        <div class="trainer-card reveal" data-delay="300">
+          <div class="trainer-img">
+            <div class="trainer-avatar" style="--clr: #22c55e">
+              <span>AH</span>
+              <div class="avatar-ring"></div>
+            </div>
+          </div>
+          <div class="trainer-info">
+            <h3>Aisha Hassan</h3>
+            <span class="trainer-role">Nutrition & Wellness Expert</span>
+            <p>Registered dietitian and certified personal trainer. Expert in sports nutrition, weight management, and metabolic health.</p>
+            <div class="trainer-stats">
+              <div><strong>120+</strong><span>Clients</span></div>
+              <div><strong>6yr</strong><span>Experience</span></div>
+              <div><strong>5★</strong><span>Rating</span></div>
+            </div>
+            <div class="trainer-tags">
+              <span>Nutrition</span>
+              <span>Wellness</span>
+              <span>Weight Loss</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEMBERSHIP ===== -->
+  <section id="membership" class="membership section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Pricing Plans</div>
+        <h2 class="section-title">Choose Your <span>Plan</span></h2>
+        <p class="section-sub">Flexible membership options for every lifestyle and budget</p>
+      </div>
+      <div class="billing-toggle reveal">
+        <span id="toggleMonthly" class="toggle-label active">Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billingToggle">
+          <span class="slider"></span>
+        </label>
+        <span id="toggleAnnual" class="toggle-label">Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="membership-grid">
+        <div class="plan-card reveal">
+          <div class="plan-header">
+            <span class="plan-icon">🌱</span>
+            <h3>Starter</h3>
+            <p>Perfect for beginners</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">PKR</span>
+            <span class="amount" data-monthly="2500" data-annual="2000">2,500</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li class="included">✓ Gym floor access</li>
+            <li class="included">✓ Locker room access</li>
+            <li class="included">✓ 2 Group classes/month</li>
+            <li class="included">✓ Fitness assessment</li>
+            <li class="excluded">✗ Personal training</li>
+            <li class="excluded">✗ Nutrition plan</li>
+            <li class="excluded">✗ Recovery sessions</li>
+          </ul>
+          <button class="plan-btn" onclick="openModal('Starter')">Get Started</button>
+        </div>
+        <div class="plan-card featured-plan reveal" data-delay="100">
+          <div class="popular-badge">⚡ Most Popular</div>
+          <div class="plan-header">
+            <span class="plan-icon">🔥</span>
+            <h3>Pro</h3>
+            <p>For serious fitness enthusiasts</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">PKR</span>
+            <span class="amount" data-monthly="5000" data-annual="4000">5,000</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li class="included">✓ Unlimited gym access</li>
+            <li class="included">✓ All group classes</li>
+            <li class="included">✓ 4 PT sessions/month</li>
+            <li class="included">✓ Nutrition consultation</li>
+            <li class="included">✓ Progress tracking</li>
+            <li class="included">✓ Recovery sessions</li>
+            <li class="excluded">✗ Unlimited PT sessions</li>
+          </ul>
+          <button class="plan-btn featured-btn" onclick="openModal('Pro')">Get Started</button>
+        </div>
+        <div class="plan-card reveal" data-delay="200">
+          <div class="plan-header">
+            <span class="plan-icon">👑</span>
+            <h3>Elite</h3>
+            <p>The ultimate experience</p>
+          </div>
+          <div class="plan-price">
+            <span class="currency">PKR</span>
+            <span class="amount" data-monthly="9000" data-annual="7200">9,000</span>
+            <span class="period">/mo</span>
+          </div>
+          <ul class="plan-features">
+            <li class="included">✓ Unlimited gym access</li>
+            <li class="included">✓ All group classes</li>
+            <li class="included">✓ Unlimited PT sessions</li>
+            <li class="included">✓ Full nutrition plan</li>
+            <li class="included">✓ Weekly check-ins</li>
+            <li class="included">✓ Recovery & yoga</li>
+            <li class="included">✓ Priority booking</li>
+          </ul>
+          <button class="plan-btn" onclick="openModal('Elite')">Get Started</button>
+        </div>
+      </div>
+      <!-- GYM TIMINGS -->
+      <div class="timings-section reveal">
+        <h3>Gym Timings</h3>
+        <div class="timings-grid">
+          <div class="timing-item">
+            <span class="day">Monday – Friday</span>
+            <span class="time">6:00 AM – 11:00 PM</span>
+          </div>
+          <div class="timing-item">
+            <span class="day">Saturday</span>
+            <span class="time">7:00 AM – 10:00 PM</span>
+          </div>
+          <div class="timing-item">
+            <span class="day">Sunday</span>
+            <span class="time">8:00 AM – 8:00 PM</span>
+          </div>
+          <div class="timing-item">
+            <span class="day">Public Holidays</span>
+            <span class="time">9:00 AM – 6:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Get In Touch</div>
+        <h2 class="section-title">Contact <span>Us</span></h2>
+        <p class="section-sub">Have questions or ready to start your journey? We're here for you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <p>Plot 12, Gulshan-e-Iqbal, Karachi, Pakistan</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p>+92 300 1234567</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <p>info@apexgym.pk</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">⏰</div>
+            <div>
+              <strong>Open Hours</strong>
+              <p>Mon–Fri: 6AM–11PM | Weekend: 7AM–10PM</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Instagram">📸 Instagram</a>
+            <a href="#" class="social-btn" aria-label="Facebook">👥 Facebook</a>
+            <a href="#" class="social-btn" aria-label="YouTube">▶️ YouTube</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal" data-delay="100">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="e.g. Ahmed" required />
+                <span class="field-error" id="fnameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="e.g. Khan" required />
+                <span class="field-error" id="lnameError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required />
+              <span class="field-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 0000000" />
+            </div>
+            <div class="form-group">
+              <label for="interest">I'm Interested In</label>
+              <select id="interest" name="interest">
+                <option value="">Select a service...</option>
+                <option>Weight Training</option>
+                <option>Cardio Program</option>
+                <option>Personal Training</option>
+                <option>Yoga & Recovery</option>
+                <option>Nutrition Plan</option>
+                <option>Group Classes</option>
+                <option>Membership Info</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your fitness goals..." required></textarea>
+              <span class="field-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="submit-btn" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-icon">→</span>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✅</div>
+            <h3>Message Sent!</h3>
+            <p>We'll get back to you within 24 hours. Time to start your journey!</p>
+            <button onclick="resetForm()">Send Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">APE<span>X</span></a>
+          <p>Your ultimate fitness destination. Forge your legacy with world-class coaching, elite equipment, and a community that never quits.</p>
+          <p class="footer-project">AICT Lab — Group 05 Project<br/>Shahbaz Naseer · Huzaifa Imran · Shehroz Khan · Hassan Bin Farhan</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Weight Training</a></li>
+            <li><a href="#services">Cardio Programs</a></li>
+            <li><a href="#services">Personal Training</a></li>
+            <li><a href="#services">Yoga & Recovery</a></li>
+            <li><a href="#services">Nutrition Planning</a></li>
+            <li><a href="#services">Group Classes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Stay Connected</h4>
+          <p>Get fitness tips, updates, and exclusive offers directly to your inbox.</p>
+          <div class="footer-newsletter">
+            <input type="email" placeholder="your@email.com" id="newsletterEmail" />
+            <button onclick="subscribeNewsletter()">→</button>
+          </div>
+          <p class="newsletter-msg" id="newsletterMsg"></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Apex Gym. Developed for AICT Lab — Group 05.</p>
+        <p>Built with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MEMBERSHIP MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="membershipModal">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-content">
+        <div class="modal-badge" id="modalPlanBadge">Pro Plan</div>
+        <h2>Join Apex Gym</h2>
+        <p>Fill in your details to claim your membership and start your transformation journey.</p>
+        <form id="membershipForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="mName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" id="mPhone" placeholder="+92 300 0000000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="mEmail" placeholder="you@email.com" required />
+          </div>
+          <div class="form-group">
+            <label>Fitness Goal</label>
+            <select id="mGoal">
+              <option>Build Muscle</option>
+              <option>Lose Weight</option>
+              <option>Improve Endurance</option>
+              <option>General Fitness</option>
+              <option>Stress Relief</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Start Date</label>
+            <input type="date" id="mDate" />
+          </div>
+          <button type="submit" class="submit-btn" id="modalSubmitBtn">
+            <span class="btn-text">Confirm Membership</span>
+            <span class="btn-icon">🏆</span>
+          </button>
+        </form>
+        <div class="modal-success" id="modalSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>Welcome to Apex!</h3>
+          <p id="modalSuccessMsg">Your membership is confirmed. Get ready to transform!</p>
+          <button onclick="closeModal()">Let's Go!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" onclick="scrollToTop()">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
